@@ -12,7 +12,7 @@ to get this contact header file. function: get_header('contact');
 ### footer.php
 function to get footer file to any where of template is: get_footer(); Even can use additional or other footer file. but footer name
 should footer-[other_name].php . Suppose your another footer file wilt for contact page. file name will: footer-contact.php and 
-to get this contact header file. function: get_footer('contact');
+to get this contact header file. function:` get_footer('contact');`
 
 ### post.php
 Post file for all post/blog's single page template. By default all single blog post will show by post.php file
@@ -21,7 +21,7 @@ Post file for all post/blog's single page template. By default all single blog p
 Post file for all page's single page template. By default all single content page will show by page.php file
 
 ### Comment.php
-You can make comment.php file to use any default style/layout for comment secton. Otherwise for comment, there are two function available. one is for showing comment: comment() and another is: comment_form(); 
+You can make comment.php file to use any default style/layout for comment secton. Otherwise for comment, there are two function available. one is for showing comment:` comment() `and another is:` comment_form(); `
 
 <ul>
   <li>comment()</li>
